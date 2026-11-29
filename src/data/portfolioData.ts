@@ -53,7 +53,7 @@ export const PROFILE = {
     'I design and build end-to-end web applications where solid systems engineering meets tactile, memorable interface craft.',
   aboutBody:
     'From structured backend APIs and resilient data models to expressive React frontends and real-time 3D web experiences, my focus is turning ambitious concepts into clean, fast, production-ready software.',
-  aboutImage: '/src/assets/images/about_architectural_monolith_1795884569723.jpg',
+  aboutImage: './src/assets/images/about_architectural_monolith_1795884569723.jpg',
   aboutImageAlt:
     'Minimalist studio composition of dark anodized aluminum and optical glass prisms refracting cool blue light',
   principles: [
@@ -230,7 +230,7 @@ export const PROJECTS: ProjectItem[] = [
       'Responsive layout designed to stay legible and fast across desktop and mobile viewports',
     ],
     stack: ['React', 'TypeScript', 'Node.js', 'REST APIs', 'Tailwind CSS'],
-    image: '/src/assets/images/project_mngo_ai_1795884567666.jpg',
+    image: './src/assets/images/project_mngo_ai_1795884567666.jpg',
     imageAlt:
       'Architectural dark glass prism refracting electric blue and indigo light representing MNGO AI',
     accent: 'blue',
@@ -252,7 +252,7 @@ export const PROJECTS: ProjectItem[] = [
       'Mobile-friendly, reduced-motion aware architecture with strict accessibility and fast builds',
     ],
     stack: ['React', 'TypeScript', 'Three.js', 'React Three Fiber', 'GSAP', 'Framer Motion', 'Tailwind CSS'],
-    image: '/src/assets/images/project_portfolio_3d_1795884567803.jpg',
+    image: './src/assets/images/project_portfolio_3d_1795884567803.jpg',
     imageAlt:
       'Sculptural sapphire glass sphere suspended inside brushed titanium concentric rings',
     accent: 'purple',
